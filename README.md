@@ -3,8 +3,7 @@
 ### 💻 Aspiring Software Engineer | AI & Backend Developer  
 
 📧 alphomr11@gmail.com  
-🔗 LinkedIn: (Add your LinkedIn link)  
-🐙 GitHub: (Add your GitHub link)  
+
 
 ---
 
